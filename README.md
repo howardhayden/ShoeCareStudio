@@ -67,7 +67,7 @@ and pauses the run.
 ## License
 
 Owner-controlled material in this snapshot is offered prospectively under the
-[Hayden Howard Proprietary Product and Source License 1.1](LICENSE), identified
+[Hayden Kiley Proprietary Product and Source License 1.1](LICENSE), identified
 as `LicenseRef-Hayden-Proprietary-1.1`. It grants no general implementation
 reuse, modification, redistribution, self-hosting, or noncommercial-use right.
 Official-product use is limited to the free offering or purchased entitlement

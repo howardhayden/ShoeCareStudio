@@ -57,9 +57,9 @@ production-gate findings are unchanged.
 
 ## Proprietary policy successor
 
-On 2026-09-23, the active prospective policy advanced from Hayden Howard
-Proprietary Product and Source License 1.0
-(`LicenseRef-Hayden-Proprietary-1.0`) to version 1.1
+On 2026-09-23, the active prospective policy advanced from version 1.0
+(`LicenseRef-Hayden-Proprietary-1.0`) to the current
+Hayden Kiley Proprietary Product and Source License 1.1
 (`LicenseRef-Hayden-Proprietary-1.1`). The original commercial-baseline commit,
 `4e78e5c7f5ff3186606bc8a53b826bceb40db921`, and its 1.0 policy remain
 immutable historical evidence. The exact superseded 1.0 terms are retained at

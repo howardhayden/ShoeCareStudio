@@ -82,9 +82,9 @@ test("repository licensing is prospectively proprietary and preserves earlier gr
   assert.notDeepEqual(bytes("LICENSE"), bytes("LICENSES/PolyForm-Noncommercial-1.0.0.txt"));
   assert.equal(
     createHash("sha256").update(bytes("LICENSE")).digest("hex"),
-    "07b7734eb4da7c79ffdd32d4641ab64eea1922e8149ebf50c430e5f54657628c",
+    "7b083fc60cd6e9785a147131c5dbf2a13a3324352acb77b32faa973f359b4746",
   );
-  assert.match(text("LICENSE"), /^# Hayden Howard Proprietary Product and Source License 1\.1/);
+  assert.match(text("LICENSE"), /^# Hayden Kiley Proprietary Product and Source License 1\.1/);
   assert.match(text("LICENSE"), /SPDX-License-Identifier: LicenseRef-Hayden-Proprietary-1\.1/);
   assert.match(text("LICENSE"), /permissions validly attached to earlier distributed copies remain governed by\s+their own terms and do not automatically attach to later copies or snapshots/i);
   assert.doesNotMatch(text("LICENSE"), /\bAI training\b/);
@@ -92,7 +92,7 @@ test("repository licensing is prospectively proprietary and preserves earlier gr
   assert.match(text("LICENSES/CC-BY-NC-SA-4.0.txt"), /^Attribution-NonCommercial-ShareAlike 4\.0 International/);
   assert.match(
     text("NOTICE"),
-    /^Required Notice: Copyright \(c\) 2026 Hayden Howard\.$/m,
+    /^Required Notice: Copyright \(c\) 2026 Hayden Kiley\.$/m,
   );
   assert.match(text("NOTICE"), /Policy effective prospectively/);
   assert.match(text("COMMERCIAL_BASELINE.md"), /495d4538f38d92bd29841dd158ee12093a72fcbf/);
